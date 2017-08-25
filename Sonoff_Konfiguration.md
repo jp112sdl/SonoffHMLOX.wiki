@@ -1,0 +1,1 @@
+Um den Sonoff mit dem WLAN sowie dem Smarthome-System zu verbinden, muss man den Konfigurationsmodus starten.
