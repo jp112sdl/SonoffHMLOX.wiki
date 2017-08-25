@@ -8,6 +8,7 @@ mittels
   - UDP-Kommando
   - eingebautem Webinterface
 
+![PowWEB](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/SonoffPow_HM_Web.png)
 
 Dabei ist eine Integration in Homematic und in Loxone recht einfach möglich.
 
