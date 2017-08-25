@@ -1,1 +1,13 @@
-Willkommen im SonoffHMLOX Wiki!
+# Willkommen im SonoffHMLOX Wiki!
+
+![Sonoff Product Picture](https://cdn.itead.cc/media/catalog/product/s/o/sonoff_05.jpg)
+
+## Die Idee
+
+Die Firma Itead bietet zu einem unschlagbar günstigen Preis Schaltaktoren an, die sich vom Handy aus über eine App steuern lassen. Ein Vorteil ist die einfache Einrichtung und die Steuerung von überall, weltweit. 
+
+Der große Nachteil dabei ist jedoch, dass man die Geräte nicht ohne Weiteres von externen Anwendungen aus dem eigenen LAN steuern kann.
+
+Dies wird nun mithilfe der SonoffHMLOW-Firmware ermöglicht.
+
+Folgende Funktionen [Link](https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht) stehen zur Verfügung
