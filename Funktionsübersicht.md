@@ -6,7 +6,7 @@ Die hier angebotene Firmware erlaubt die Steuerung von Sonoff
 mittels
   - direktem HTTP-Aufruf von Steuerbefehlen
   - UDP-Kommando
-  - eingebautem Webinterface http://<ip>/
+  - eingebautem Webinterface http://\<ip\>/
 
 ![PowWEB](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/SonoffPow_HM_Web.png)
 
