@@ -4,7 +4,7 @@
 
 ## Die Idee
 
-Die Firma Itead bietet zu einem unschlagbar günstigen Preis Schaltaktoren an, die sich vom Handy aus über eine App steuern lassen. Ein Vorteil ist die einfache Einrichtung und die Steuerung von überall, weltweit. 
+Die Firma [Itead](https://www.itead.cc) bietet zu einem unschlagbar günstigen Preis Schaltaktoren an, die sich vom Handy aus über eine App steuern lassen. Ein Vorteil ist die einfache Einrichtung und die Steuerung von überall, weltweit. 
 
 Der große Nachteil dabei ist jedoch, dass man die Geräte nicht ohne Weiteres von externen Anwendungen aus dem eigenen LAN steuern kann.
 
