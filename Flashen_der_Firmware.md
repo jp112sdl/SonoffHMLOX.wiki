@@ -1,4 +1,32 @@
 **Flashen des Sonoff Devices** 
+
 Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die neueste Binärdatei bei den 
   - [Releases](https://github.com/jp112sdl/SonoffHMLOX/releases) herunterzuladen und mit dem 
-  - [ESP Flasher](https://github.com/jp112sdl/SonoffHMLOX/raw/master/tools/ESPLoader.exe) direkt auf den Sonoff zu laden. 
+  - [ESP Loader](https://github.com/jp112sdl/SonoffHMLOX/raw/master/tools/ESPLoader.exe) direkt auf den Sonoff zu laden. 
+
+Vorbereitung:
+  - ESP Loader noch *nicht* starten
+  - COM-Port des FTDI-Adapter notieren (oder merken :))
+  - Sonoff in den Flash-Modus versetzen
+    - Taster gedrückt halten
+    - FTDI-Adapter anschließen
+    - Taster loslassen
+
+
+Nun den ESP Loader starten und den entsprechenden COM-Port sowie die Firmwaredatei auswählen.
+
+![Flasher1](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ESP_Flasher1.png)
+
+Mit einen Klick auf den Button "Flash" wird der Flash-Vorgang gestartet.
+
+![Flasher2](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ESP_Flasher2.png)
+
+Nach Beenden des Vorgangs, den Sonoff nicht sofort vom Adapter trennen!
+
+Es erscheint im Log-Fenster die Debug-Ausgabe des Sonoff.
+
+Der Flash-Vorgang war erfolgreich, wenn eine Ausgabe ähnlich wie auf dem Bild erscheint und die grüne LED anfängt, schnell zu blinken.
+
+![Flasher3](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ESP_Flasher3.png)
+
+Jetzt kann der Sonoff vom FTDI-Adapter getrennt werden, sofern man nicht sofort die Erstkonfiguration durchführen möchte.
