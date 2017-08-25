@@ -1,1 +1,1 @@
-Welcome to the SonoffHMLOX wiki!
+Willkommen im SonoffHMLOX Wiki!
