@@ -10,4 +10,4 @@ Der große Nachteil dabei ist jedoch, dass man die Geräte nicht ohne Weiteres v
 
 Dies wird nun mithilfe der SonoffHMLOW-Firmware ermöglicht.
 
-Folgende Funktionen ([Link])(https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht) stehen zur Verfügung
+Folgende Funktionen ([Link](https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht)) stehen zur Verfügung
