@@ -17,3 +17,10 @@ Der Timer kann auch nachträglich gesetzt werden, wenn das Gerät bereits einges
 
 Ein Timer-Wert von `0` deaktiviert den Timer und schaltet das Gerät dauerhaft ein.
 
+**Beispiele:**
+
+Einschalten = `http://<ip>/1`
+
+Einschalten für 1 Minute = `http://<ip>/1?t=60`
+
+
