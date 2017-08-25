@@ -4,7 +4,7 @@
 |----------|:-------------:|
 ausschalten | `0`
 einschalten | `1`
-einschalten<br>(mit Timer) | `1?t=xx`<br>xx=Einschaltdauer in Sekunden
+einschalten<br>(mit Timer) | `1?t=xx`<br>`xx` = Einschaltdauer in Sekunden
 umschalten | `toggle`
 Status abfragen | `getState`
 Gerät neustarten | `reboot`
