@@ -29,4 +29,4 @@ Der Flash-Vorgang war erfolgreich, wenn eine Ausgabe ähnlich wie auf dem Bild e
 
 ![Flasher3](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ESP_Flasher3.png)
 
-Jetzt kann der Sonoff vom FTDI-Adapter getrennt werden, sofern man nicht sofort die Erstkonfiguration durchführen möchte.
+Jetzt kann der Sonoff vom FTDI-Adapter getrennt werden, sofern man nicht sofort die [Erstkonfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/Sonoff_Konfiguration) durchführen möchte.
