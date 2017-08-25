@@ -1,0 +1,19 @@
+**Der Sonoff kann gesteuert werden, in dem nachfolgend aufgeführte URLs bspw. via curl oder im Browser aufgerufen werden:**
+
+| Befehl | Aufruf<br>`http://<ip>/...` |
+|----------|:-------------:|
+ausschalten | `0`
+einschalten | `1`
+einschalten<br>(mit Timer) | `1?t=xx`<br>xx=Einschaltdauer in Sekunden
+umschalten | `toggle`
+Status abfragen | `getState`
+Gerät neustarten | `reboot`
+Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
+Leistungswerte anzeigen<br>_nur Sonoff POW_ | `getPower`
+
+
+
+Der Timer kann auch nachträglich gesetzt werden, wenn das Gerät bereits eingeschaltet ist.
+
+Ein Timer-Wert von `0` deaktiviert den Timer und schaltet das Gerät dauerhaft ein.
+
