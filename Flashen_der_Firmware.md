@@ -4,6 +4,10 @@ Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die ne
   - [Releases](https://github.com/jp112sdl/SonoffHMLOX/releases) herunterzuladen und mit dem 
   - [ESP Loader](https://github.com/jp112sdl/SonoffHMLOX/raw/master/tools/ESPLoader.exe) direkt auf den Sonoff zu laden. 
 
+Verbindung des Sonoff Switch mit dem FTDI-Adapter:
+![ftdi_connect](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ftdi_connect.jpg)
+
+
 Vorbereitung:
   - ESP Loader noch *nicht* starten
   - COM-Port des FTDI-Adapter notieren (oder merken :))
