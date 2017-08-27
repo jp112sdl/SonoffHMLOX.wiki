@@ -4,7 +4,6 @@
   - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
   - [UDP-Steuerung](UDP_Steuerung)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
-
   Verbindung mit dem PC herstellen
       - [Switch](Switch_FTDI)
       - [S20](S20_FTDI)
