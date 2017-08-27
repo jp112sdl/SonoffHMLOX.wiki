@@ -1,16 +1,16 @@
 **Flashen des Sonoff Devices** 
 
+Zum Einspielen der Firmware auf das Sonoff-Gerät, ist ein FTDI-Adapter erforderlich.
+Diesen gibt es bspw. bei [Amazon](https://www.amazon.de/FT232RL-FTDI-USB-auf-TTL-Serienadapter-Arduino/dp/B00HSXDGOE)
+
 Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die neueste Binärdatei bei den 
   - [Releases](https://github.com/jp112sdl/SonoffHMLOX/releases) herunterzuladen und mit dem 
   - [ESP Loader](https://github.com/jp112sdl/SonoffHMLOX/raw/master/tools/ESPLoader.exe) direkt auf den Sonoff zu laden. 
 
-Verbindung des Sonoff Switch mit dem FTDI-Adapter:
-![ftdi_connect](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ftdi_connect.jpg)
-
-
 Vorbereitung:
   - ESP Loader noch *nicht* starten
-  - COM-Port des FTDI-Adapter notieren (oder merken :))
+  - FTDI-Adapter mit dem USB-Port des PC verbinden
+  - COM-Port des FTDI-Adapter im Windows-Gerätemanager notieren (oder merken :))
   - Sonoff in den Flash-Modus versetzen
     - Taster gedrückt halten
     - FTDI-Adapter anschließen
