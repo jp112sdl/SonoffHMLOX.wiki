@@ -5,10 +5,10 @@
   - [UDP-Steuerung](UDP_Steuerung)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
   Verbindung mit dem PC herstellen
-      - [Switch](Switch_FTDI)
-      - [S20](S20_FTDI)
-      - [POW](POW_FTDI)
-  - [Updates Over-the-air](Flash_OTA)
+  - [Switch](Switch_FTDI)
+  - [S20](S20_FTDI)
+  - [POW](POW_FTDI)
+- [Updates Over-the-air](Flash_OTA)
 - [(Erst-)Konfiguration](Sonoff_Konfiguration)
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
