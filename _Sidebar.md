@@ -12,4 +12,5 @@
 - [(Erst-)Konfiguration](Sonoff_Konfiguration)
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
+  - [Loxone](Loxone)
 - [Kalibrieren (POW)](POW_Kalibrierung)
