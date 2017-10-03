@@ -5,7 +5,8 @@
     - Funktion = Exec
     - Control = Schalter
     - Name = Sonoff    
-  - es wird anschließend in der WebUI ein Gerät namens "Sonoff" mit 16 Kanälen erzeugt. Den ersten Kanal benenennt man um, zB in "Sonoff1". Die restlichen Kanäle kann man in der Einstellung des Geräts deaktivieren, das dient der Übersichtlichkeit.
+  - es wird anschließend in der WebUI ein Gerät namens "Sonoff" mit 16 Kanälen erzeugt. 
+Den ersten Kanal benenennt man um, wie hier z.B. in "Sonoff1". 
  
 ![cuxddev](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_CUxD_sonoff_anlegen.png)    
   
@@ -13,14 +14,17 @@
 
 **Einrichtung der Steuerung**
 
-  Wechsel zur Oberfläche der CCU. Hier rufen wir Einstellung - Geräte auf und gehen in die Einstellung des Geräts/Kanals "Sonoff1".
-  Dort wird in "SWITCH|CMD_LONG" der Einschaltbefehl eingetragen:
-  
-  ```/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/1```
-  
+  Wechseln zu "Einstellungen" -> "Geräte" und in die Einstellung des Geräts/1.Kanals "Sonoff1" gehen.
+
   Unter "SWITCH|CMD_SHORT" wird der Ausschaltbefehl eingetragen:
   
-  ```/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/0```
+  `/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/0`
+
+  In "SWITCH|CMD_LONG" wird der Einschaltbefehl eingetragen:
+  
+  `/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/1`
+  
+
  
   Abschließend mit OK speichern und jetzt kann das Sonoff Gerät über die Homematic Oberfläche geschaltet werden.
   
