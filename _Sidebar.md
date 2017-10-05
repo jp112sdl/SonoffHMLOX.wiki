@@ -7,6 +7,7 @@
   - [Switch](Switch_FTDI)
   - [S20](S20_FTDI)
   - [POW](POW_FTDI)
+  - [Touch](Touch_FTDI)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
 - [Updates Over-the-air](Flash_OTA)
 - [(Erst-)Konfiguration](Sonoff_Konfiguration)
