@@ -14,3 +14,5 @@ Die Bezeichnung der Kanäle setzt sich immer aus dem im Sonoff eingegebenen **Ge
 ![cuxddev](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_CUxD_sonoffsender_anlegen.png)    
   
 ![cuxddevname](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_Geraetebenennung_Sender.png)  
+
+Das Relais lässt sich getrennt davon trotzdem noch via [HTTP](Direkte_HTTP_Steuerung) oder [UDP](UDP_Steuerung) steuern!
