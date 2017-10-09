@@ -14,4 +14,7 @@
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
   - [Loxone](Loxone)
+- Sonoff Touch nur als Sender verwenden
+  - [Homematic](HomematicTouchAsSender)
+  - [Loxone](LoxoneTouchAsSender)
 - [Kalibrieren (POW)](POW_Kalibrierung)
