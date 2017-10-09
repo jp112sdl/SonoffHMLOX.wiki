@@ -22,6 +22,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
       - **Variable für Leistung** (HomeMatic: Name der Systemvariable für die Leistung)
     - zusätzliche Option bei "Sonoff Switch":
       - **LED deaktiviert** deaktiviert die grüne LED im Normalbetrieb (keine Anzeige, wenn das Relais eingeschaltet ist)
+    - "Touch als Sender" = das Relais schaltet nicht bei Berührung!
   - **IP der CCU2** (HomeMatic) oder des **MiniServers** (Loxone)
   - **Schaltzustand wiederherstellen** (soll nach einem Stromausfall der Sonoff wieder eingeschaltet werden, wenn er es zum Zeitpunkt des Ausfalls war?)
   - **Sonoff Gerätename** (Name des CUxD-Geräts in HomeMatic) 
