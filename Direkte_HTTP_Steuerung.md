@@ -23,6 +23,8 @@ Ein Timer-Wert von `0` deaktiviert den Timer und schaltet das Gerät dauerhaft e
 
 Einschalten = `http://<ip>/1`
 
+Einschalten und Senden des Schaltzustands an die Zentrale = `http://<ip>/1?ts=1`
+
 Einschalten für 1 Minute = `http://<ip>/1?t=60`
 
 
