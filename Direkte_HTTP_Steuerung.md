@@ -3,7 +3,9 @@
 | Befehl | Aufruf<br>`http://<ip>/...` |
 |----------|:-------------:|
 ausschalten | `0` oder `off`
+ausschalten und Senden des<br>Schaltvorgangs an die Zentrale | `0?ts=1` oder `off?ts=1`
 einschalten | `1` oder `on`
+einschalten und Senden des<br>Schaltvorgangs an die Zentrale | `1?ts=1` oder `off?ts=1`
 einschalten<br>(mit Timer) | `1?t=xx`<br>`xx` = Einschaltdauer in Sekunden
 umschalten | `2` oder `toggle`
 Status abfragen | `getState`
@@ -22,5 +24,6 @@ Ein Timer-Wert von `0` deaktiviert den Timer und schaltet das Gerät dauerhaft e
 Einschalten = `http://<ip>/1`
 
 Einschalten für 1 Minute = `http://<ip>/1?t=60`
+
 
 
