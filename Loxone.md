@@ -12,7 +12,7 @@
     - HTTP Methode bei AUS: ``GET``
     - Als Digitalausgang verwenden: ``☑``
 
-## Sonoff -> Loxone: Virteller UDP Eingang
+## Sonoff -> Loxone: Virtueller UDP Eingang
 
 - **Virtueller UDP Eingang**
   - UDP Empfangsport: ``<wie im Sonoff definiert>``
