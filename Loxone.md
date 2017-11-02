@@ -27,5 +27,5 @@
     - Als Digitaleingang verwenden: ``☑``
 
 ## Beispielimplementation mit einem 2 Tasten "Schalter" für ein Bad Radio
-![Loxone Config](https://github.com/jp112sdl/SonoffHMLOX/blob/develop/Images/Loxone_Config_Plan.png?raw=true)
+![Loxone Config](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/Loxone_Config_Plan.png?raw=true)
 
