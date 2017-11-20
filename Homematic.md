@@ -59,4 +59,5 @@ Ist der `GPIO 14 Mode`: `Taster` gewählt, kann der GPIO 14 Eingang als CUxD-Tas
 Um diese Funktion zu nutzen, ist ein CUxD Taster einzurichten, dessen Bezeichnung so lautet, wie der Sonoff Gerätename mit dem Zusatz `:1`<br>
 Beispiel:<br>
 Sonoff Gerätename = SonoffWohnzimmer<br>
-so lautet der Name des CUxD Tasters SonoffWohnzimmer:1
+so lautet der Name des CUxD Tasters SonoffWohnzimmer:1<br>
+siehe auch Anleitung [Sonoff Touch als Sender](https://github.com/jp112sdl/SonoffHMLOX/wiki/HomematicTouchAsSender)
