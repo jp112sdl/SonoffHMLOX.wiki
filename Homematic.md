@@ -41,3 +41,22 @@ Beispiel für einen 2-Minuten-Timer:
 Der Timer wird deaktiviert
   - wenn ein Ausschaltbefehl (`http://{ip-des-sonoff}/0`) gesendet wird
   - wenn ein Einschaltbefehl ohne Timer-Angabe (`http://{ip-des-sonoff}/1`) gesendet wird (Dauer-Ein)
+
+# Zusätzlicher Taster oder Schalter an GPIO Pin 14
+Auf der Platine des Sonoff Switch befindet sich ein digitaler Eingang.<br>
+An ihn lässt sich ein externer (Wand-)Taster/Schalter (GPIO14 / GND) anschließen.<br>
+![gpio14](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/GPIO14_1.jpg)  
+<br>
+In der Konfiguration kann man nun auswählen, wie man den GPIO14 nutzen möchte.<br>
+`GPIO 14 Mode`
+ - `Taster`: Ein Tastendruck toggelt (wechselt) zwischen Ein und Aus
+ - `Schalter (absolut)`: Die Schalterposition bspw. "unten" ist immer aus und "oben" ist immer an.<br>**Achtung: Wird über einen externen Befehl ein Schaltvorgang ausgelöst, so ist an der Schalterposition nicht mehr eindeutig erkennbar, ob der Sonoff ein- oder ausgeschaltet ist!**
+  - `Schalter (toggle)`: Ein Wechsel der Schalterposition führt einen Wechsel des Schaltzustands des Sonoff durch.
+<br>
+
+`GPIO14 nur Sender`<br>
+Ist der `GPIO 14 Mode`: `Taster` gewählt, kann der GPIO 14 Eingang als CUxD-Taster verwendet werden - ohne einen Schaltvorgang auszulösen.<br>Es entsteht dadurch ein separater Sender-Kanal.<br>
+Um diese Funktion zu nutzen, ist ein CUxD Taster einzurichten, dessen Bezeichnung so lautet, wie der Sonoff Gerätename mit dem Zusatz `:1`<br>
+Beispiel:<br>
+Sonoff Gerätename = SonoffWohnzimmer<br>
+so lautet der Name des CUxD Tasters SonoffWohnzimmer:1
