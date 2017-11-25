@@ -27,7 +27,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
   - **Schaltzustand wiederherstellen** (soll nach einem Stromausfall der Sonoff wieder eingeschaltet werden, wenn er es zum Zeitpunkt des Ausfalls war?)
   - **Sonoff Gerätename** (Name des CUxD-Geräts in HomeMatic) 
   - **Backend** eingesetztes Smarthome-System
-  - **Loxone: **
+  - **Loxone:**
     - **UDP-Port**
 
 ![SonoffConfig1](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/Sonoff-ConfigMode1.png)
