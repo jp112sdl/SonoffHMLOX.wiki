@@ -3,10 +3,10 @@
 
 | Befehl | Zeichenfolge |
 |----------|:-------------:|
-ausschalten | `0` oder `off`
-einschalten | `1` oder `on`
+ausschalten | `0`
+einschalten | `1`
 einschalten<br>(mit Timer) | `1?t=xx`<br>`xx` = Einschaltdauer in Sekunden
-umschalten | `2` oder `toggle`
+umschalten | `2`
 Gerät neustarten | `reboot`
 Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
 
