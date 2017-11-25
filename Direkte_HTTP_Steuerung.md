@@ -2,12 +2,12 @@
 
 | Befehl | Aufruf<br>`http://<ip>/...` |
 |----------|:-------------:|
-ausschalten | `0` oder `off`
-ausschalten und Senden des<br>Schaltvorgangs an die Zentrale | `0?ts=1` oder `off?ts=1`
-einschalten | `1` oder `on`
-einschalten und Senden des<br>Schaltvorgangs an die Zentrale | `1?ts=1` oder `off?ts=1`
+ausschalten | `0`
+ausschalten und Senden des<br>Schaltvorgangs an die Zentrale | `0?ts=1`
+einschalten | `1`
+einschalten und Senden des<br>Schaltvorgangs an die Zentrale | `1?ts=1`
 einschalten<br>(mit Timer) | `1?t=xx`<br>`xx` = Einschaltdauer in Sekunden
-umschalten | `2` oder `toggle`
+umschalten | `2`
 Status abfragen | `getState`
 Gerät neustarten | `reboot`
 Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
