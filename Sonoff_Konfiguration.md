@@ -3,7 +3,7 @@ Um den Sonoff mit dem WLAN sowie dem Smarthome-System zu verbinden, muss man den
 **Tipp:**
 Es empfiehlt sich, zunächst die Vorbereitungen am Smarthome-System vorzunehmen (HomeMatic oder Loxone), um alle Konfigurationsparameter im Sonoff festlegen zu können.
 
-Beim Anlegen der Spannung an den Sonoff, blinkt die LED ca. 4 Sekunden lang schnell.
+Beim Anlegen der Spannung an den Sonoff blinkt die LED ca. 4 Sekunden lang schnell.
 
 Wird während dieser Zeit der Taster gedrückt, wechselt die LED zu einem dauerhaften Leuchten.
 
