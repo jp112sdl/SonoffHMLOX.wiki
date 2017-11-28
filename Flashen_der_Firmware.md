@@ -9,16 +9,14 @@ Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die ne
   - [Releases](https://github.com/jp112sdl/SonoffHMLOX/releases) herunterzuladen und mit dem 
   - [ESP Loader](https://github.com/jp112sdl/SonoffHMLOX/raw/master/tools/ESPLoader.exe) direkt auf den Sonoff zu laden. 
 
-Vorbereitung:
+**Vorbereitungen:**
+  - FTDI-Adapter noch **nicht** mit dem PC verbinden
   - Sonoff mit dem FTDI-Adapter verbinden ([Switch](Switch_FTDI), [S20](S20_FTDI), [POW](POW_FTDI))
-  - ESP Loader noch *nicht* starten
-  - FTDI-Adapter mit dem USB-Port des PC verbinden
-  - COM-Port des FTDI-Adapter im Windows-Gerätemanager notieren (oder merken :))
   - Sonoff in den Flash-Modus versetzen
     - Taster gedrückt halten
-    - FTDI-Adapter anschließen
+    - FTDI-Adapter mit dem USB-Port des PC verbinden
     - Taster loslassen
-
+  - COM-Port des FTDI-Adapter im Windows-Gerätemanager notieren (oder merken :))
 
 Nun den ESP Loader starten und den entsprechenden COM-Port sowie die Firmwaredatei auswählen.
 
