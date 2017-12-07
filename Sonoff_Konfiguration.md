@@ -19,7 +19,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
   - **Sonoff Modell**
     - zusätzliche Option bei "Sonoff POW":
       - **Messintervall** (wie häufig (Sekunden) sollen die Leistungswerte ans Smarthome übertragen werden)
-      - **Variable für Leistung** (HomeMatic: Name der Systemvariable für die Leistung)
+      - **Variable für Leistung** (HomeMatic: Name der Systemvariable für die Leistung, darf **nicht** identisch wie der **Sonoff Gerätename** sein)
     - zusätzliche Option bei "Sonoff Switch":
       - **LED deaktiviert** deaktiviert die grüne LED im Normalbetrieb (keine Anzeige, wenn das Relais eingeschaltet ist)
     - "Touch als Sender" = das Relais schaltet nicht bei Berührung!
