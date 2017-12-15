@@ -4,7 +4,7 @@
   - [UDP-Steuerung](UDP_Steuerung)
 - Verbindung mit dem PC herstellen
   - [Switch](Switch_FTDI)
-  - [S20](S20_FTDI)
+  - [S20](S20_FTDI) (auch SV)
   - [POW](POW_FTDI)
   - [Touch](Touch_FTDI)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
