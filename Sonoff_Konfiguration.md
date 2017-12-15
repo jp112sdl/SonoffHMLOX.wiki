@@ -17,6 +17,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
   - **SSID** (kann auch oben angeklickt werden)
   - **WLAN**-Sicherheitsschlüssel
   - **Sonoff Modell**
+    - bei Verwendung des Sonoff SV ist Switch/S20 auszuwählen
     - zusätzliche Option bei "Sonoff POW":
       - **Messintervall** (wie häufig (Sekunden) sollen die Leistungswerte ans Smarthome übertragen werden)
       - **Variable für Leistung** (HomeMatic: Name der Systemvariable für die Leistung, darf **nicht** identisch wie der **Sonoff Gerätename** sein)
