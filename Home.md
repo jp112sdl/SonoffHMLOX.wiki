@@ -11,3 +11,7 @@ Der große Nachteil dabei ist jedoch, dass man die Geräte nicht ohne Weiteres v
 Dies wird nun mithilfe der SonoffHMLOW-Firmware ermöglicht.
 
 Folgende Funktionen ([Link](https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht)) stehen zur Verfügung.
+
+Unterstützung weiterer Modelle:
+- eine Firmware für den Sonoff Dual / HVIO (als Schalt-Aktor) gibts [hier](https://github.com/jp112sdl/SonoffDualHVIOHMLOX) 
+- eine Firmware für den Sonoff Dual / HVIO (als Rollladen-Aktor) gibts [hier](https://github.com/jp112sdl/SonoffDualShutterHMLOX) 
