@@ -26,7 +26,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
     - "Touch als Sender" = das Relais schaltet nicht bei Berührung!
   - **IP der CCU2** (HomeMatic) oder des **MiniServers** (Loxone)
   - **Schaltzustand wiederherstellen** (soll nach einem Stromausfall der Sonoff wieder eingeschaltet werden, wenn er es zum Zeitpunkt des Ausfalls war?)
-  - **Sonoff Gerätename** (Name des CUxD-Geräts in HomeMatic) 
+  - **Sonoff Gerätename** (Name des CUxD-Schalter-*Kanals* in HomeMatic) 
   - **Backend** eingesetztes Smarthome-System
   - **Loxone:**
     - **UDP-Port**
