@@ -20,14 +20,14 @@ Den ersten Kanal benenennt man um, wie hier z.B. in "Sonoff1".<br>
 
   Unter "SWITCH|CMD_SHORT" wird der Ausschaltbefehl eingetragen:
   
-  `/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/0`
+  `/usr/local/addons/cuxd/curl -s http://1.2.3.4/0`
 
   In "SWITCH|CMD_LONG" wird der Einschaltbefehl eingetragen:
   
-  `/usr/local/addons/cuxd/curl -s http://{ip-des-sonoff}/1`
+  `/usr/local/addons/cuxd/curl -s http://1.2.3.4/1`
   
 
- 
+  **1.2.3.4 ist durch die IP-Adresse des Sonoff zu ersetzen!**<br><br>
   Abschließend mit OK speichern und jetzt kann das Sonoff Gerät über die Homematic Oberfläche geschaltet werden.
   
   
@@ -38,11 +38,11 @@ Der Aufruf der Einschalt-URL kann um den Parameter `?t=xxx` ergänzt werden.
 xxx ist dabei die Anzahl an Sekunden, die der Sonoff eingeschaltet bleiben soll.
 
 Beispiel für einen 2-Minuten-Timer:
-`http://{ip-des-sonoff}/1?t=120`
+`http://1.2.3.4/1?t=120`
 
 Der Timer wird deaktiviert
-  - wenn ein Ausschaltbefehl (`http://{ip-des-sonoff}/0`) gesendet wird
-  - wenn ein Einschaltbefehl ohne Timer-Angabe (`http://{ip-des-sonoff}/1`) gesendet wird (Dauer-Ein)
+  - wenn ein Ausschaltbefehl (`http://1.2.3.4/0`) gesendet wird
+  - wenn ein Einschaltbefehl ohne Timer-Angabe (`http://1.2.3.4/1`) gesendet wird (Dauer-Ein)
 
 # Zusätzlicher Taster oder Schalter an GPIO Pin 14
 Auf der Platine des Sonoff Switch befindet sich ein digitaler Eingang.<br>
