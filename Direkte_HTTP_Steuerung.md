@@ -11,6 +11,7 @@ umschalten | `2`
 Status abfragen | `getState`
 Gerät neustarten | `reboot`
 Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
+CUxD Geräteadressen neu einlesen | `reloadCUxD`
 Leistungswerte anzeigen<br>_nur Sonoff POW_ | `getPower`
 
 
@@ -26,6 +27,5 @@ Einschalten = `http://<ip>/1`
 Einschalten und Senden des Schaltzustands an die Zentrale = `http://<ip>/1?ts=1`
 
 Einschalten für 1 Minute = `http://<ip>/1?t=60`
-
 
 
