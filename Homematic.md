@@ -5,14 +5,19 @@
     - Funktion = Exec
     - Control = Schalter
     - Name = Sonoff    
-  - es wird anschließend in der WebUI ein Gerät namens "Sonoff" mit 16 Kanälen erzeugt. 
  
-![cuxddev](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_CUxD_sonoff_anlegen.png)    
+ 
+![cuxddev](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_CUxD_sonoff_anlegen.png)   
+<br>
+Es wurde anschließend in der WebUI ein Gerät namens "Sonoff" mit 16 Kanälen erzeugt.  
+Mit einem einzelnen CUxD **Gerät** mit 16 **Kanälen** sind somit 16 verschiedene Sonoffs steuerbar.
   
 ![cuxddevname](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_Geraetebenennung.png)  
 <br>
 Nun benennt man einen der Kanäle, wie hier z.B. in **Sonoff1**.<br> 
-**Achtung: Der Name des jeweiligen verwendeten Kanals** (pro CUxD Gerät mit 16 Kanälen sind somit 16 verschiedene Sonoffs steuerbar), **muss mit dem Sonoff Gerätenamen in der [Konfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/Sonoff_Konfiguration) überein stimmen!**
+**Achtung:**<br>Der Name des CUxD **Gerätes** darf nicht den selben Namen haben, wie einer der CUxD **Kanäle** und somit auch nicht wie der Gerätename des Sonoff!<br>
+**Achtung:**<br>Der Name des jeweiligen verwendeten **Kanals** muss mit dem **Sonoff Gerätenamen** in der [Konfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/Sonoff_Konfiguration) übereinstimmen!
+
 
 
 **Einrichtung der Steuerung**
