@@ -10,8 +10,8 @@
 ![cuxddev](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_CUxD_sonoff_anlegen.png)   
 <br>
 Es wurde anschließend in der WebUI ein Gerät namens "Sonoff" mit 16 Kanälen erzeugt.  
-Mit einem einzelnen CUxD **Gerät** mit 16 **Kanälen** sind somit 16 verschiedene Sonoffs steuerbar.
-  
+Mit einem einzelnen CUxD **Gerät** mit 16 **Kanälen** sind somit 16 verschiedene Sonoffs steuerbar.<br>
+<br>WebUI: Einstellungen->Geräte:<br>  
 ![cuxddevname](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/CCU_Geraetebenennung.png)  
 <br>
 Nun benennt man einen der Kanäle, wie hier z.B. in **Sonoff1**.<br> 
