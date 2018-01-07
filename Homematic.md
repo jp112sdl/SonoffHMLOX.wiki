@@ -16,7 +16,7 @@ Mit einem einzelnen CUxD **Gerät** mit 16 **Kanälen** sind somit 16 verschiede
 <br>
 Nun benennt man einen der Kanäle, wie hier z.B. in **Sonoff1**.<br> 
 **Achtung:**<br>Der Name des CUxD **Gerätes** darf nicht den selben Namen haben, wie einer der CUxD **Kanäle** und somit auch nicht wie der Gerätename des Sonoff!<br>
-**Achtung:**<br>Der Name des jeweiligen verwendeten **Kanals** muss mit dem **Sonoff Gerätenamen** in der [Konfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/Sonoff_Konfiguration) übereinstimmen!
+**Achtung:**<br>Der Name des jeweiligen verwendeten **CUxD Kanals** muss mit dem **Sonoff Gerätenamen** in der [Konfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/Sonoff_Konfiguration) übereinstimmen!
 
 
 
