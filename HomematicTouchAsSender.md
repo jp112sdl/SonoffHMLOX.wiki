@@ -5,8 +5,8 @@
     - Funktion = Exec
     - Control = Taster
     - Name = SonoffSender    
-  - es wird anschließend in der WebUI ein Gerät namens "SonoffSender" mit 16 Kanälen erzeugt. 
-Den ersten Kanal benenennt man um, wie hier z.B. in "**Sonoff1:1**". 
+  - es wird anschließend in der WebUI ein Gerät namens "SonoffSender" mit 16 Kanälen erzeugt.<br> 
+Einen **Kanal** benenennt man nun um, wie hier z.B. in "**Sonoff1:1**". 
 
 **Hinweis:**
 Die Bezeichnung der Kanäle setzt sich immer aus dem im Sonoff eingegebenen **Gerätenamen** und **:1** zusammen!
