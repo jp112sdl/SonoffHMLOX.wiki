@@ -1,4 +1,6 @@
 Beim Sonoff **SV / S20** sind die Pins auf der Platine bereits beschriftet.
+Es gibt auch Modelle, deren Pins nicht beschriftet sind und wo auch RX / TX vertauscht sind.
+Da muss man einfach ein bisschen probieren.
 
 | Sonoff | FTDI |
 |------|----|
