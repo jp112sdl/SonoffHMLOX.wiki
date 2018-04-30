@@ -1,4 +1,4 @@
-| OBI | FTDI |
+| OBI | FTDI (3.3 V!) |
 |------|----|
  GND | GND 
  VCC | VCC 
