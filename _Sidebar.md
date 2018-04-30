@@ -7,6 +7,7 @@
   - [S20](S20_FTDI) (auch SV)
   - [POW](POW_FTDI)
   - [Touch](Touch_FTDI)
+  - [Obi WiFi Steckdose](Obi_FTDI)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
 - [Updates Over-the-air](Flash_OTA)
 - [(Erst-)Konfiguration](Sonoff_Konfiguration)
