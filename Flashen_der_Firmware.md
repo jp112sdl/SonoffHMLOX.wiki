@@ -11,11 +11,14 @@ Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die ne
 
 **Vorbereitungen:**
   - FTDI-Adapter **[Der Jumper muss unbedingt auf 3.3V stecken!]** noch **nicht** mit dem PC verbinden
-  - Sonoff mit dem FTDI-Adapter verbinden ([Switch](Switch_FTDI), [S20](S20_FTDI), [POW](POW_FTDI))
-  - Sonoff in den Flash-Modus versetzen
-    - Taster gedrückt halten
-    - FTDI-Adapter mit dem USB-Port des PC verbinden
-    - Taster loslassen
+  - Sonoff mit dem FTDI-Adapter verbinden ([Switch](Switch_FTDI), [S20](S20_FTDI), [POW](POW_FTDI), [OBI WiFi Steckdose](Obi_FTDI))
+  - Flash-Modus aktivieren:
+    - Sonoff:
+      - Taster gedrückt halten
+      - FTDI-Adapter mit dem USB-Port des PC verbinden
+      - Taster loslassen
+    - OBI Steckdose:
+      - GPIO0 mit GND verbinden
   - COM-Port des FTDI-Adapter im Windows-Gerätemanager notieren (oder merken :))
 
 Nun den ESP Loader starten und den entsprechenden COM-Port sowie die Firmwaredatei auswählen.
