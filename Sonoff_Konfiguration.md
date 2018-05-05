@@ -11,6 +11,8 @@ Der Konfigurationsmodus ist jetzt aktiv.
 
 Am PC/Notebook sucht man nun nach neuen WLAN-Netzen. Es taucht ein neues WLAN namens `Sonoff-xx:xx:xx:xx:xx:xx` auf, mit dem man sich verbindet.
 
+Im Normalfall erfolgt die Verbindung ohne Passwort. Sollte wider Erwarten ein Passwort verlangt werden, bitte hiermit versuchen [#50](https://github.com/jp112sdl/SonoffHMLOX/issues/50).
+
 Nach kurzer Zeit öffnet sich automatisch die Seite des Konfigurationsportals (geschieht dies nicht nach ca. 10...15 Sekunden, so ist im Browser die Seite http://192.168.4.1 manuell aufzurufen).
 
 Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und Smarthome-System):
