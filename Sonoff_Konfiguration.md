@@ -29,7 +29,10 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
       - **LED deaktiviert** deaktiviert die grüne LED im Normalbetrieb (keine Anzeige, wenn das Relais eingeschaltet ist)
     - "Touch als Sender" = das Relais schaltet nicht bei Berührung!
   - **IP der CCU2** (HomeMatic) oder des **MiniServers** (Loxone)
-  - **Schaltzustand wiederherstellen** (soll nach einem Stromausfall der Sonoff wieder eingeschaltet werden, wenn er es zum Zeitpunkt des Ausfalls war?)
+  - **Schaltzustand bei Boot**
+    - **Aus**: nach Stromzufuhr bleibt das Relais aus
+    - **letzter Zustand**: nach Stromzufuhr wird der letzte Schaltzustand wiederhergstellt
+    - **Ein**: nach Stromzufuhr wird das Relais immer eingeschaltet
   - **Sonoff Gerätename** (Name des CUxD-Schalter-*Kanals* in HomeMatic) 
   - **Backend** eingesetztes Smarthome-System
   - **Loxone:**
