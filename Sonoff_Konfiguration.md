@@ -27,7 +27,7 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
       - _wird keine Übertragung von einer der beiden oder beider Variablen an die CCU gewünscht: Feld(er) leer lassen_
     - zusätzliche Option bei "**Sonoff Switch**":
       - **LED deaktiviert** deaktiviert die grüne LED im Normalbetrieb (keine Anzeige, wenn das Relais eingeschaltet ist)
-    - "Touch als Sender" = das Relais schaltet nicht bei Berührung!
+    - **Touch als Sender** = das Relais schaltet nicht bei Berührung! Es wird lediglich der Touch-Impuls an die CCU als langer/kurzen Tastendruck gesendet
   - **IP der CCU2** (HomeMatic) oder des **MiniServers** (Loxone)
   - **Schaltzustand bei Boot**
     - **Aus**: nach Stromzufuhr bleibt das Relais aus
